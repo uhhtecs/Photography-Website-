@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShotByTecc | Philadelphia Photographer</title>
+<meta name="description" content="ShotByTecc is a Philadelphia-based photographer capturing sports, portraits and special moments. Book a session.">
+<meta property="og:title" content="ShotByTecc | Philadelphia Photographer">
+<meta property="og:image" content="images/sports-number-6.webp">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23d9f23d' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo">SHOTBYTECC</a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  <nav id="menu">
+    <a href="#work">Work</a><a href="#about">About</a><a href="#book">Book</a><a href="#instagram">Instagram</a>
+    <a href="#book" class="pill">Book a Session</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <img class="hero-img" src="images/sports-number-6.webp" alt="Basketball player in a lime #6 jersey on an outdoor court, photographed by ShotByTecc" fetchpriority="high">
+  <div class="hero-shade"></div>
+  <div class="hero-copy">
+    <p class="kicker rise" style="--d:.1s">Philadelphia, Pennsylvania</p>
+    <h1 class="name" id="heroName" aria-label="ShotByTecc">SHOTBYTECC</h1>
+    <p class="tagline rise" style="--d:.9s">Capturing Moments. Telling Stories.</p>
+    <p class="intro rise" style="--d:1.05s">I'm a Philadelphia-based photographer shooting sports, portraits and the moments worth keeping.</p>
+    <div class="btns rise" style="--d:1.2s">
+      <a href="#work" class="btn solid">View My Work</a>
+      <a href="#book" class="btn line">Book a Session</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="work">
+  <div class="head reveal"><h2>Selected Work</h2><p>Sports, portraits and everything in between.</p></div>
+  <div class="filters reveal" id="filters" role="tablist" aria-label="Gallery categories"></div>
+  <div class="gallery" id="gallery" aria-live="polite"></div>
+</section>
+
+<section class="sec about" id="about">
+  <figure class="about-img reveal"><img src="images/portrait-library.webp" alt="Portrait photographed by ShotByTecc in a library" loading="lazy" width="535" height="525"></figure>
+  <div class="about-copy reveal">
+    <h2>Behind the lens</h2>
+    <p>I'm a photographer based in Philadelphia, Pennsylvania. I love the energy of sports, the personality in a good portrait, and the special moments people want to hold onto.</p>
+    <p>Whether it's a game on the court, a portrait session or something you're celebrating, my goal is simple: photos that feel real and look great.</p>
+    <a href="#book" class="btn solid">Work with me</a>
+  </div>
+</section>
+
+<section class="sec book" id="book">
+  <div class="head reveal"><h2>Book a Session</h2><p>Tell me what you have in mind and I'll get back to you.</p></div>
+  <div class="book-grid">
+    <form id="bookForm" class="form reveal">
+      <label>Name<input name="name" required autocomplete="name"></label>
+      <label>Email<input type="email" name="email" required autocomplete="email"></label>
+      <label>Type of photography
+        <select name="type" required>
+          <option value="" disabled selected>Select one</option>
+          <option>Sports</option><option>Portrait</option><option>Event</option><option>Lifestyle</option><option>Something else</option>
+        </select></label>
+      <label>Preferred date<input type="date" name="date" id="dateField"></label>
+      <label class="full">Message<textarea name="message" rows="5" required placeholder="Location, what you're planning, anything I should know"></textarea></label>
+      <button class="btn solid full" type="submit">Send Booking Request</button>
+      <p class="status full" id="formStatus" role="status"></p>
+    </form>
+    <aside class="contact reveal">
+      <h3>Prefer to reach out directly?</h3>
+      <p>DM for inquiries.</p>
+      <a class="btn line" href="https://www.instagram.com/shotbytecc/" target="_blank" rel="noopener">DM @shotbytecc</a>
+      <p class="small">Email<br><a href="mailto:YOUR-BUSINESS-EMAIL@example.com" data-email>YOUR-BUSINESS-EMAIL@example.com</a></p>
+      <p class="small">Based in Philadelphia, PA</p>
+    </aside>
+  </div>
+</section>
+
+<section class="sec ig" id="instagram">
+  <div class="head reveal"><h2>Follow along</h2><p>New work lands on Instagram first.</p></div>
+  <div class="ig-strip reveal">
+    <a href="https://www.instagram.com/shotbytecc/" target="_blank" rel="noopener" aria-label="ShotByTecc on Instagram"><img src="images/sports-court-battle.webp" alt="" loading="lazy"></a>
+    <a href="https://www.instagram.com/shotbytecc/" target="_blank" rel="noopener" aria-label="ShotByTecc on Instagram"><img src="images/portrait-pink-bloom.webp" alt="" loading="lazy"></a>
+    <a href="https://www.instagram.com/shotbytecc/" target="_blank" rel="noopener" aria-label="ShotByTecc on Instagram"><img src="images/portrait-library.webp" alt="" loading="lazy"></a>
+  </div>
+  <a class="btn solid reveal" href="https://www.instagram.com/shotbytecc/" target="_blank" rel="noopener">@shotbytecc on Instagram</a>
+</section>
+</main>
+
+<footer class="foot">
+  <a href="#home" class="logo">SHOTBYTECC</a>
+  <nav><a href="#work">Work</a><a href="#about">About</a><a href="#book">Book</a><a href="https://www.instagram.com/shotbytecc/" target="_blank" rel="noopener">Instagram</a></nav>
+  <p>&copy; <span id="yr"></span> ShotByTecc. Philadelphia, PA. All photographs belong to ShotByTecc.</p>
+</footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-x" id="lbX" aria-label="Close">&times;</button>
+  <button class="lb-n prev" id="lbP" aria-label="Previous">&#8249;</button>
+  <img id="lbImg" alt="">
+  <button class="lb-n next" id="lbN" aria-label="Next">&#8250;</button>
+  <p class="lb-cap" id="lbCap"></p>
+</div>
+
+<script src="js/gallery-data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
